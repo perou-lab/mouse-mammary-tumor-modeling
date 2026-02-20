@@ -49,7 +49,7 @@ sfit_high <- survfit(formula = Surv(time, event) ~ 1, data = df[df$group == "hig
 
 pdf(file = "./plots/2D_elasticnet_performance_human_scanb.pdf", width = 2, height = 2, pointsize = 6)
 par(mar = c(3.25, 3.25, 1.5, 1) + 0.1, mgp = c(2.25, 0.75, 0), xpd = TRUE)
-plot(x = NA, y = NA, xlim = c(0, 10), ylim = c(0.475, 1), xlab = "Time (years)", ylab = "Recurrence-free survival", main = "SCAN-B (n = 6329)", 
+plot(x = NA, y = NA, xlim = c(0, 10), ylim = c(0.475, 1), xlab = "Time (years)", ylab = "Relapse-free survival", main = "SCAN-B (n = 6329)", 
 	 axes = FALSE, xaxs = "i", yaxs = "i")
 axis(side = 1, lwd = 0.5)
 axis(side = 2, at = seq(0.5, 1, by = 0.1), las = 1, lwd = 0.5)

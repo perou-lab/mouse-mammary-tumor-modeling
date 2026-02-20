@@ -54,5 +54,5 @@ plot_cd40ag_survival <- function(df_survival, tumor_model, filename, xlim, cmap,
 
 plot_cd40ag_survival(df_survival = df_survival, tumor_model = "KPB25L-UV", filename = "./plots/5A_KPB25L-UV_CD40Ag_survival.pdf", xlim = c(0, 120), cmap = cmap, cmap_labels = cmap_labels)
 plot_cd40ag_survival(df_survival = df_survival, tumor_model = "T11-APOBEC", filename = "./plots/5B_T11-APOBEC_CD40Ag_survival.pdf", xlim = c(0, 120), cmap = cmap, cmap_labels = cmap_labels)
-plot_cd40ag_survival(df_survival = df_survival, tumor_model = "2224", filename = "./plots/5C_2224_CD40Ag_survival.pdf", xlim = c(0, 60), cmap = cmap, cmap_labels = cmap_labels)
-plot_cd40ag_survival(df_survival = df_survival, tumor_model = "2208", filename = "./plots/5D_2208_CD40Ag_survival.pdf", xlim = c(0, 60), cmap = cmap, cmap_labels = cmap_labels)
+plot_cd40ag_survival(df_survival = df_survival, tumor_model = "2224", filename = "./plots/5C_2224_CD40Ag_survival.pdf", xlim = c(0, 40), cmap = cmap, cmap_labels = cmap_labels)
+plot_cd40ag_survival(df_survival = df_survival, tumor_model = "2208", filename = "./plots/5D_2208_CD40Ag_survival.pdf", xlim = c(0, 40), cmap = cmap, cmap_labels = cmap_labels)

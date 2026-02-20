@@ -42,7 +42,7 @@ plot_module_scanb <- function(row.name, module_name, file_name, flip_pred) {
 	
 	pdf(file = file_name, width = 2, height = 2, pointsize = 6)
 	par(mar = c(3.25, 3.25, 2.5, 1) + 0.1, mgp = c(2.25, 0.75, 0), xpd = TRUE)
-	plot(x = NA, y = NA, xlim = c(0, 10), ylim = c(0.475, 1), xlab = "Time (years)", ylab = "Recurrence-free survival", main = paste0("SCAN-B (n = 6329)\n", module_name), 
+	plot(x = NA, y = NA, xlim = c(0, 10), ylim = c(0.475, 1), xlab = "Time (years)", ylab = "Relapse-free survival", main = paste0("SCAN-B (n = 6329)\n", module_name), 
 		 axes = FALSE, xaxs = "i", yaxs = "i")
 	axis(side = 1, lwd = 0.5)
 	axis(side = 2, at = seq(0.5, 1, by = 0.1), las = 1, lwd = 0.5)

@@ -8,7 +8,7 @@ genes_keep <- intersect(row.names(res_de), row.names(res_biomarker))
 df_res <- data.frame(row.names = genes_keep, 
 					 foldchange = as.data.frame(res_de)[genes_keep, "log2FoldChange"], 
 					 biomarker = res_biomarker[genes_keep, "Estimate"], 
-					 gene_list = genes_keep %in% gene_list_mouse)
+					 gene_list = genes_keep %in% gene_list)
 
 pdf(file = "./plots/4A_biomarker_io_pointmap.pdf", width = 2.25, height = 2, pointsize = 6)
 par(mar = c(3.5, 3.5, 1, 1), mgp = c(2.2, 0.7, 0))
