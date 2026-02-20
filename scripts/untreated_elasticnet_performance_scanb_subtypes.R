@@ -34,7 +34,7 @@ cindex_all <- Cindex(pred = -prediction_scanb,
 					 y = Surv(time = df_scanb$time, 
 					 		 event = df_scanb$event))
 
-clinical_group_name <- c("HR+/Her2-" = "1_HRposHER2neg", "Her2+" = "2_HER2pos", "TNBC" = "3_TNBC")
+clinical_group_name <- c("HR+/HER2-" = "1_HRposHER2neg", "HER2+" = "2_HER2pos", "TNBC" = "3_TNBC")
 
 for (clinical_subtype_i in levels(df_scanb$clinical_subtype)) {
 	
@@ -59,7 +59,7 @@ for (clinical_subtype_i in levels(df_scanb$clinical_subtype)) {
 	
 	pdf(file = paste0("./plots/untreated_elasticnet_performance_human_scanb_", clinical_group_name[clinical_subtype_i], "_.pdf"), width = 1.75, height = 1.75, pointsize = 6)
 	par(mar = c(3.25, 3.25, 2.5, 1) + 0.1, mgp = c(2.25, 0.75, 0), xpd = TRUE)
-	plot(x = NA, y = NA, xlim = c(0, 10), ylim = c(0.475, 1), xlab = "Time (years)", ylab = "Recurrence-free survival", main = paste0(clinical_subtype_i," (n = ", nrow(df), ")\nElastic Net"), 
+	plot(x = NA, y = NA, xlim = c(0, 10), ylim = c(0.475, 1), xlab = "Time (years)", ylab = "Relapse-free survival", main = paste0(clinical_subtype_i," (n = ", nrow(df), ")\nElastic Net"), 
 		 axes = FALSE, xaxs = "i", yaxs = "i")
 	axis(side = 1, lwd = 0.5)
 	axis(side = 2, at = seq(0.5, 1, by = 0.1), las = 1, lwd = 0.5)
