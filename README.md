@@ -2,7 +2,7 @@
 
 This repository contains to code needed to reproduce the analyses of Sutcliffe et. al. "Transcriptomic profiling of mouse mammary tumors enables prognostic and predictive biomarker discovery for human breast cancers"
 
-The `scripts` folder includes pre-processing scripts that begin with `0_`. Figures and tables are also organized by file name (e.g. Figure 2B was produced with the `2B_elasticnet_features_barplot.R` script.
+The `scripts` folder includes pre-processing scripts that begin with `0_`. Figures and tables are also organized by file name (e.g. Figure 2B was produced with the `2B_elasticnet_features_barplot.R` script. Scripts relevant to supplemental analyses do not begin with a figure/panel number/letter.
 
 Human validation sets can be obtained/requested from their respective sources (see paper Methods for details).
 
